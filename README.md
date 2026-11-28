@@ -1,7 +1,7 @@
 # Java DSA Practice
 
 This repository contains my Java programs and Data Structures
-and Algorithms practice.
+and Algorithms practice. 
 
 ## Topics
 - Java Basics

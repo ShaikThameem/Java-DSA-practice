@@ -1,0 +1,24 @@
+package Loops;
+
+import java.util.Scanner;
+
+public class GCD_LCM {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("enter a number:");
+        int a=sc.nextInt();
+        System.out.print("enter a number:");
+        int b=sc.nextInt();
+        sc.close();
+        System.out.println("LCM:"+lcm(a,b));
+        System.out.println("GCD:"+gcd(a,b));
+
+    }
+    public static int lcm(int a, int b){
+        return (a*b)/gcd(a,b);
+    }
+    public static int gcd(int a,int b){
+        if (b==0) return a;
+        return gcd(b,a%b);
+    }
+}

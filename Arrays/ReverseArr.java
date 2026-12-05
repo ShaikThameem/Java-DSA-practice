@@ -19,9 +19,18 @@ public class ReverseArr {
             a[i]=a[s-i-1];
             a[s-i-1]=temp;
         }
+        // int i=0;
+        // int j=s-1;
+        // while (i<j) {
+        //     int temp=a[i];
+        //     a[i]=a[j];
+        //     a[j]=temp;
+        //     i++;
+        //     j--;
+        // }
         System.out.print("Reversed array:");
-        for (int i : a) {
-            System.out.print(i+" ");
+        for (int k : a) {
+            System.out.print(k+" ");
         }
         System.out.println();
     }

@@ -12,7 +12,6 @@ public class SecondMax {
             System.out.print("enter number:");
             a[i]=sc.nextInt();
         }
-        System.out.print("enter sum value:");
         sc.close();
         int max=Integer.MIN_VALUE;
         int smax=Integer.MIN_VALUE;

@@ -16,7 +16,7 @@ public class TwoSum {
         int sum=sc.nextInt();
         sc.close();
         boolean found=false;
-        for (int i = 0; i < a.length; i++) {
+        for (int i = 0; i < a.length-1; i++) {
             for (int j = i+1; j < a.length; j++) {
                 if (a[i]+a[j]==sum) {
                     System.out.println("requred sum acheived with index no:"+i+"and"+j);

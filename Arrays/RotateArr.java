@@ -15,6 +15,7 @@ public class RotateArr {
         System.out.print("enter the rotation of array:");
         int r=sc.nextInt();
         sc.close();
+        r%=n;
         Rev(a,0,r-1);
         Rev(a, r, n-1);
         Rev(a,0,n-1);

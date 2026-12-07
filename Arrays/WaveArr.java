@@ -13,7 +13,6 @@ public class WaveArr {
         }
         sc.close();
         Arrays.sort(a);
-        Arrays.sort(a);
 
         for (int i = 0; i < n-1; i += 2) {
         int temp = a[i];

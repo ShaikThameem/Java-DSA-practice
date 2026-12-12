@@ -4,6 +4,7 @@ import java.util.Scanner;
 import java.util.Arrays;
 public class twoSum {
     public static void main(String[] args) {
+        //Time complexity O(nlog n)
         Scanner sc=new Scanner(System.in);
         System.out.print("enter size of array:");
         int n=sc.nextInt();

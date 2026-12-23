@@ -21,12 +21,24 @@ public class binarysearch {
     public static int binarYSearch(int[] a,int k){
         int l=0;
         int h=a.length-1;
-        while(l<=h){
+        int idx=-1;
+        // while(l<=h){
+        //     int min=(l+h)/2;
+        //     if (a[min]==k) return min;
+        //     else if(a[min]<k) l=min+1;
+        //     else h=min-1;
+        // }
+
+        
+        while (l<=h) {
             int min=(l+h)/2;
-            if (a[min]==k) return min;
-            else if(a[min]<k) l=min+1;
-            else h=min-1;
+            if (a[min]>k) h=min-1;
+            else if (a[min]<k) l=min+1;
+            else {
+                idx=min;
+                h=min-1;
+            }
         }
-        return -1;
+        return idx;
     }
 }

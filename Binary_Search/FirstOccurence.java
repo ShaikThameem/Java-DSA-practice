@@ -6,6 +6,7 @@ public class FirstOccurence {
         System.out.print("enter size:");
         int n=sc.nextInt();
         int [] a=new int[n];
+        System.out.println("enter sorted array");
         for (int i = 0; i < n; i++) {
             System.out.print("enter number:");
             a[i]=sc.nextInt();
